@@ -10,20 +10,20 @@ Voor de Lighthouse-test heb ik gekeken naar de toegankelijkheid van de website o
 
 De website heeft de volgende scores behaald:
 
-- **Desktop: 91%
-- **Mobiel: 91%
+- Desktop: 91%
+- Mobiel: 91%
 
 De scores laten zien dat de website al goed toegankelijk is, maar dat er nog een aantal verbeterpunten zijn.
 
 ## Desktop
 
-Accessibility-score: **93**
+Accessibility-score: **91%**
 
 <img width="1408" height="881" alt="Scherm­afbeelding 2026-11-01 om 00 24 28" src="https://github.com/user-attachments/assets/adb7aad6-8136-465c-9386-563ba622ff7a" />
 
 ## Mobiel
 
-Accessibility-score: **91**
+Accessibility-score: **91%**
 
 <img width="1408" height="881" alt="Scherm­afbeelding 2026-11-01 om 00 23 10" src="https://github.com/user-attachments/assets/5966cad4-bc6a-440f-8481-6f408ce1463f" />
 
